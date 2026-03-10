@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>معرض الصور | لوفينغ هومز</title>
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&family=Tajawal:wght@400;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Main Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>\n    <a href="#main-content" class="skip-link">انتقل إلى المحتوى الرئيسي</a>
+
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container nav-container">
+            <div class="logo">
+                <i class="fas fa-paw"></i> لوفينغ <span>هومز</span>
+            </div>
+
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-link">الرئيسية</a>
+                <a href="about.html" class="nav-link">من نحن</a>
+                <a href="facilities.html" class="nav-link">المرافق</a>
+                <a href="packages.html" class="nav-link">الحزم</a>
+                <a href="services.html" class="nav-link">المنتجات</a>
+                <a href="gallery.html" class="nav-link active">المعرض</a>
+                <a href="advice.html" class="nav-link">نصائح</a>
+                <a href="contact.html" class="nav-link">اتصل بنا</a>
+            </nav>
+
+            <button class="mobile-menu-btn" aria-label="فتح القائمة">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <!-- Page Header -->
+        <section class="section"
+            style="background-color: var(--secondary); color: var(--white); text-align: center; padding: var(--spacing-xl) 0;">
+            <div class="container">
+                <h1 style="color: var(--white); margin-bottom: 1rem;">معرض لوفينغ هومز</h1>
+                <p style="color: rgba(255,255,255,0.8); max-width: 700px; margin: 0 auto;">لمحات من السعادة والرفاهية
+                    التي يعيشها ضيوفنا</p>
+            </div>
+        </section>
+
+        <!-- Gallery Grid -->
+        <section class="section">
+            <div class="container">
+                <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px;">
+
+                    <div class="glass-card" style="padding: 0; overflow: hidden; height: 300px;">
+                        <img src="assets/images/hero.png" alt="مدخل المنتجع"
+                            style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s;"
+                            onmouseover="this.style.transform='scale(1.1)'"
+                            onmouseout="this.style.transform='scale(1)'">
+                    </div>
+
+                    <div class="glass-card" style="padding: 0; overflow: hidden; height: 300px;">
+                        <img src="assets/images/spa.png" alt="جلسة استرخاء"
+                            style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s;"
+                            onmouseover="this.style.transform='scale(1.1)'"
+                            onmouseout="this.style.transform='scale(1)'">
+                    </div>
+
+                    <div class="glass-card" style="padding: 0; overflow: hidden; height: 300px;">
+                        <img src="assets/images/forest.png" alt="تمشية في الغابة"
+                            style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s;"
+                            onmouseover="this.style.transform='scale(1.1)'"
+                            onmouseout="this.style.transform='scale(1)'">
+                    </div>
+
+                    <!-- Placeholders for more gallery items using CSS gradients for visual variety -->
+                    <div class="glass-card"
+                        style="padding: 0; overflow: hidden; height: 300px; background: linear-gradient(45deg, #eee, #ddd); display: flex; align-items: center; justify-content: center;">
+                        <i class="fas fa-dog" style="font-size: 5rem; color: #bbb;"></i>
+                    </div>
+
+                    <div class="glass-card"
+                        style="padding: 0; overflow: hidden; height: 300px; background: linear-gradient(45deg, #D36C21, #FF9B42); display: flex; align-items: center; justify-content: center;">
+                        <i class="fas fa-bone" style="font-size: 5rem; color: rgba(255,255,255,0.5);"></i>
+                    </div>
+
+                    <div class="glass-card"
+                        style="padding: 0; overflow: hidden; height: 300px; background: linear-gradient(45deg, #2C5F2D, #4E8B4E); display: flex; align-items: center; justify-content: center;">
+                        <i class="fas fa-paw" style="font-size: 5rem; color: rgba(255,255,255,0.5);"></i>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="logo" style="color: var(--white); margin-bottom: 1.5rem;">
+                        <i class="fas fa-paw"></i> لوفينغ <span>هومز</span>
+                    </div>
+                    <p>فندق الكاب الرائد في هونج كونج، نقدم خدمات متكاملة تضمن راحة وسعادة حيواناتكم الأليفة.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>روابط سريعة</h3>
+                    <a href="about.html">عن الشركة</a>
+                    <a href="facilities.html">المرافق</a>
+                    <a href="packages.html">الحزم والأسعار</a>
+                    <a href="advice.html">نصائح ومساعدة</a>
+                </div>
+                <div class="footer-col">
+                    <h3>معلومات الاتصال</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> هونج كونج، المطار القديم</p>
+                    <p><i class="fas fa-phone"></i> +852 1234 5678</p>
+                    <p><i class="fas fa-envelope"></i> info@lovinghomes.hk</p>
+                    <p><i class="fas fa-clock"></i> مفتوح 24/7</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 لوفينغ هومز. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
+
